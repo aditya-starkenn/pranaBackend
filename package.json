@@ -1,0 +1,26 @@
+{
+  "name": "prana-mqtt-consumer",
+  "version": "1.0.0",
+  "description": "PRANA MQTT → QuestDB health data pipeline",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test:single": "node src/test/mockPublisher.js --single",
+    "test:bulk": "node src/test/mockPublisher.js --bulk",
+    "test:sleep": "node src/test/mockPublisher.js --sleep",
+    "test:alert": "node src/test/mockPublisher.js --alert",
+    "test:recovery": "node src/test/mockPublisher.js --recovery"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "express": "^5.2.1",
+    "mqtt": "^5.3.0",
+    "pg": "^8.11.0",
+    "socket.io": "^4.8.3",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
